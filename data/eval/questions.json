@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q01",
+    "question": "What communication compression technique does FedZip use to reduce the size of model updates sent from clients to the server?",
+    "expected_answer": "FedZip uses gradient compression or quantization to reduce model update sizes.",
+    "expected_sources": ["FedZip.pdf"]
+  },
+  {
+    "id": "q02",
+    "question": "How does FedSparse differ from standard FedAvg in the way it handles sparse gradient updates?",
+    "expected_answer": "FedSparse sends only sparse (top-k) gradient updates instead of full dense gradients.",
+    "expected_sources": ["Fedsparse.pdf"]
+  },
+  {
+    "id": "q03",
+    "question": "What is the role of a cross-encoder reranker in federated learning document retrieval systems?",
+    "expected_answer": "A cross-encoder reranker scores query-document pairs jointly to improve ranking quality.",
+    "expected_sources": []
+  },
+  {
+    "id": "q04",
+    "question": "What communication overhead reduction percentage does FedCode achieve compared to standard federated learning baselines?",
+    "expected_answer": "FedCode reduces communication overhead significantly compared to FedAvg baselines.",
+    "expected_sources": ["FedCode.pdf"]
+  },
+  {
+    "id": "q05",
+    "question": "How does the paper '5551 Communication-Efficient Federated Learning' address the problem of non-IID data distributions across clients?",
+    "expected_answer": "The paper proposes methods to handle non-IID data in federated settings through gradient corrections or personalization.",
+    "expected_sources": ["5551_Communication_Efficient_F.pdf"]
+  },
+  {
+    "id": "q06",
+    "question": "What gradient sparsification threshold is used in FedSparse, and how does it affect convergence?",
+    "expected_answer": "FedSparse applies a top-k or threshold-based sparsification that may slow convergence but reduces communication.",
+    "expected_sources": ["Fedsparse.pdf"]
+  },
+  {
+    "id": "q07",
+    "question": "In the FedCode paper, what encoding scheme is proposed for compressing federated learning model updates?",
+    "expected_answer": "FedCode uses a coding-theoretic approach such as low-rank or quantized encodings for model updates.",
+    "expected_sources": ["FedCode.pdf"]
+  },
+  {
+    "id": "q08",
+    "question": "What is the relationship between the number of communication rounds and model accuracy in reducing communication overhead in federated learning?",
+    "expected_answer": "Fewer communication rounds can reduce overhead but may lower model accuracy; the trade-off is central to these papers.",
+    "expected_sources": ["Reducing Communication Overhead in FL.pdf"]
+  },
+  {
+    "id": "q09",
+    "question": "Which federated learning papers explicitly evaluate their method on image classification benchmarks such as CIFAR-10 or MNIST?",
+    "expected_answer": "Multiple papers evaluate on CIFAR-10 or MNIST to benchmark communication-efficient FL methods.",
+    "expected_sources": ["FedZip.pdf", "Fedsparse.pdf", "FedCode.pdf"]
+  },
+  {
+    "id": "q10",
+    "question": "How do the communication compression methods in these papers handle the accumulation of compression errors across multiple federated learning rounds?",
+    "expected_answer": "Error feedback or error accumulation mechanisms are used to correct compression errors over rounds.",
+    "expected_sources": ["FedZip.pdf", "Fedsparse.pdf", "5551_Communication_Efficient_F.pdf"]
+  }
+]

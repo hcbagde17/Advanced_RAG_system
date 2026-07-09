@@ -1,4 +1,4 @@
-# ── Core framework ─────────────────────────────────────────────────────────────
+#Core framework 
 langchain>=0.3.0
 langchain-core>=0.3.0
 langchain-community>=0.3.0
@@ -7,33 +7,29 @@ langchain-google-genai>=2.0.0
 langchain-pinecone>=0.2.0
 langchain-huggingface>=0.1.0
 langchain-text-splitters>=0.3.0
-langchain-experimental>=0.3.0    # SemanticChunker (Strategy B)
+langchain-experimental>=0.3.0    # SemanticChunker
 
-# ── Document loading ──────────────────────────────────────────────────────────
-pypdf>=4.0.0                     # PyPDFLoader backend
+#Document loading
+pypdf>=4.0.0                    
 
-# ── Embeddings ────────────────────────────────────────────────────────────────
-openai>=1.0.0                    # text-embedding-3-small
-sentence-transformers>=3.0.0     # cross-encoder reranker + BGE HuggingFace models
-tiktoken>=0.7.0                  # token-aware length function (optional)
+#Embeddings                  
+sentence-transformers>=3.0.0     
+tiktoken>=0.7.0                  
 
-# ── Vector store ──────────────────────────────────────────────────────────────
-pinecone>=5.0.0                  # Pinecone client (Serverless)
+#Vector store
+pinecone>=5.0.0           
 
-# ── Sparse retrieval ──────────────────────────────────────────────────────────
-rank-bm25>=0.2.2                 # BM25Okapi
+#Sparse retrieval
+rank-bm25>=0.2.2                 
 
-# ── LLM ───────────────────────────────────────────────────────────────────────
-google-generativeai>=0.8.0       # Gemini backend for langchain-google-genai
+google-generativeai>=0.8.0     
 
-# ── UI ────────────────────────────────────────────────────────────────────────
 streamlit>=1.35.0
 
-# ── Evaluation & data ─────────────────────────────────────────────────────────
 pandas>=2.0.0
 
-# ── Config & environment ──────────────────────────────────────────────────────
+# Config & environment
 python-dotenv>=1.0.0
 
-# ── Testing ───────────────────────────────────────────────────────────────────
+#Testing 
 pytest>=8.0.0
